@@ -5,3 +5,12 @@ button{
     padding: 10px;
     border: 2px solid red
 }
+
+.flex-container div {
+  background: peachpuff;
+  border: 4px solid brown;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
